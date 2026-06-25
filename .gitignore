@@ -1,0 +1,122 @@
+# ============================
+
+# Operating System Files
+
+# ============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+
+# VS Code
+
+# ============================
+
+.vscode/
+.history/
+
+# ============================
+
+# JetBrains IDEs
+
+# ============================
+
+.idea/
+*.iml
+
+# ============================
+
+# Logs
+
+# ============================
+
+*.log
+logs/
+
+# ============================
+
+# Node.js
+
+# ============================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ============================
+
+# Python
+
+# ============================
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual Environments
+
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebooks
+
+.ipynb_checkpoints/
+
+# ============================
+
+# Environment Variables
+
+# ============================
+
+.env
+.env.*
+
+# ============================
+
+# Build & Distribution
+
+# ============================
+
+dist/
+build/
+coverage/
+
+# ============================
+
+# Temporary Files
+
+# ============================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# ============================
+
+# Chrome Extension Packaging
+
+# ============================
+
+*.crx
+*.pem
+
+# ============================
+
+# Keep Required Runtime Files
+
+# ============================
+
+!assets/browserguard_model.onnx
+!lib/*.wasm
+!lib/*.js
